@@ -4,7 +4,7 @@
 
 我们的公开知识库关注身心放松、觉察式运动与日常健康文化。学校的方法有两个相互补充的方向：通过身体放松心智，也通过心理练习放松身体。
 
-[中文文章库](https://aura-balance.ru/zh-articles) · [俄文文章库](https://aura-balance.ru/stati) · [English catalog](README.en.md) · [学校网站](https://aura-balance.ru/)
+[中文文章库](https://aura-balance.ru/zh-articles) · [俄文文章库](https://aura-balance.ru/stati) · [English catalog](README.en.md) · [Catalogue français](README.fr.md) · [学校网站](https://aura-balance.ru/)
 
 以下是十三篇文章的中文简介。十篇完整中文文章已发布，其余三篇暂提供俄文原文链接，中文翻译正在进行编辑审查。
 
