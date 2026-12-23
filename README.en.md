@@ -18,8 +18,8 @@ These are short English descriptions of the thirteen articles. Full English tran
 
 4. **The Architecture of Health** — The school's perspective on the interconnected structures of the body. [Russian original](https://aura-balance.ru/arhi).
 5. **The Biomechanics Matrix** — The school's holistic approach to movement and the relationships between bodily structures. [Russian original](https://aura-balance.ru/1).
-6. **How the Environment Affects Cell Life** — The extracellular matrix and research into how cells interact with their surroundings. [Russian original](https://aura-balance.ru/vliyanie-okruzheniya-na-zhizn-kletok).
-7. **The Wonder of the Golden Ratio** — An exploration of proportions, spirals and natural forms. [Russian original](https://aura-balance.ru/chudo-zolotogo-secheniya).
+6. **How the Environment Affects Cell Life** — The extracellular matrix and research into how cells interact with their surroundings. [Read in English](https://aura-balance.ru/en-how-environment-affects-cells) · [Russian original](https://aura-balance.ru/vliyanie-okruzheniya-na-zhizn-kletok).
+7. **The Wonder of the Golden Ratio** — An exploration of proportions, spirals and natural forms. [Read in English](https://aura-balance.ru/en-wonder-of-the-golden-ratio) · [Russian original](https://aura-balance.ru/chudo-zolotogo-secheniya).
 8. **Sport and the Biomechanics of Movement** — Sergey Moguta's perspective on whole-body coordination in sport. [Russian original](https://aura-balance.ru/pro).
 9. **A Space for Philosophy** — Attention, bodily awareness and returning to oneself. [Read in English](https://aura-balance.ru/en-space-of-philosophy) · [Russian original](https://aura-balance.ru/chu).
 
