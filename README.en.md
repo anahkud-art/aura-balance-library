@@ -4,7 +4,7 @@
 
 The open library explores the art of relaxation, mindful movement, and everyday wellbeing. Our approach brings together two complementary routes: relaxing the mind through the body, and relaxing the body through the mind.
 
-[English article library](https://aura-balance.ru/en-articles) · [Russian article library](https://aura-balance.ru/stati) · [School website](https://aura-balance.ru/)
+[English article library](https://aura-balance.ru/en-articles) · [Russian article library](https://aura-balance.ru/stati) · [School website](https://aura-balance.ru/) · [Chinese catalog](README.zh.md) · [French catalog](README.fr.md)
 
 These are short English descriptions of the thirteen articles. Full English translations are being published progressively. Where the English version is not yet available, the link is explicitly marked as the Russian original.
 
