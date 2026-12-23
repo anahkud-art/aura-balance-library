@@ -10,9 +10,9 @@ These are short English descriptions of the thirteen articles. Full English tran
 
 ## A culture of wellbeing
 
-1. **A Culture of Health Begins with Moderation** — Finding your own measure in daily life and avoiding unnecessary extremes. [Russian original](https://aura-balance.ru/kultura-mery).
-2. **A Culture of Attention** — Practicing attention and bringing awareness to everyday experience. [Russian original](https://aura-balance.ru/kultura-vnimaniya).
-3. **Do Not Rush Your Stretching** — Gentle, unhurried movement and comfortable breathing during stretching. [Russian original](https://aura-balance.ru/kultura-rastyazheniya).
+1. **A Culture of Health Begins with Moderation** — Finding your own measure in daily life and avoiding unnecessary extremes. [Read in English](https://aura-balance.ru/en-culture-of-moderation) · [Russian original](https://aura-balance.ru/kultura-mery).
+2. **A Culture of Attention** — Practicing attention and bringing awareness to everyday experience. [Read in English](https://aura-balance.ru/en-culture-of-attention) · [Russian original](https://aura-balance.ru/kultura-vnimaniya).
+3. **Do Not Rush Your Stretching** — Gentle, unhurried movement and comfortable breathing during stretching. [Read in English](https://aura-balance.ru/en-dont-rush-stretching) · [Russian original](https://aura-balance.ru/kultura-rastyazheniya).
 
 ## Body, movement and philosophy
 
@@ -21,13 +21,13 @@ These are short English descriptions of the thirteen articles. Full English tran
 6. **How the Environment Affects Cell Life** — The extracellular matrix and research into how cells interact with their surroundings. [Russian original](https://aura-balance.ru/vliyanie-okruzheniya-na-zhizn-kletok).
 7. **The Wonder of the Golden Ratio** — An exploration of proportions, spirals and natural forms. [Russian original](https://aura-balance.ru/chudo-zolotogo-secheniya).
 8. **Sport and the Biomechanics of Movement** — Sergey Moguta's perspective on whole-body coordination in sport. [Russian original](https://aura-balance.ru/pro).
-9. **A Space for Philosophy** — Attention, bodily awareness and returning to oneself. [Russian original](https://aura-balance.ru/chu).
+9. **A Space for Philosophy** — Attention, bodily awareness and returning to oneself. [Read in English](https://aura-balance.ru/en-space-of-philosophy) · [Russian original](https://aura-balance.ru/chu).
 
 ## The art of relaxation: questions and answers
 
-10. **How Can I Learn to Relax?** — Relaxation is a skill that can be practiced through both body and mind. Sergey Moguta discusses partner exercises, wave gymnastics and gradual movement practice. [Russian original](https://aura-balance.ru/kak-nauchitsya-rasslablyatsya).
-11. **I Can't Relax and Feel Tense All the Time. What Can I Do?** — Everyday tension and the habit of living on autopilot. A simple practice focuses attention on the sensations of gently opening and closing your hands. [Russian original](https://aura-balance.ru/ne-mogu-rasslabitsya).
-12. **How Can I Unwind After Work?** — Gentle stretching, comfortable breathing and other ways to shift attention from thoughts to bodily sensations; regular practice can help develop the skill of relaxation. [Russian original](https://aura-balance.ru/kak-snyat-stress-posle-raboty).
+10. **How Can I Learn to Relax?** — Relaxation is a skill that can be practiced through both body and mind. Sergey Moguta discusses partner exercises, wave gymnastics and gradual movement practice. [Read in English](https://aura-balance.ru/en-how-to-learn-to-relax) · [Russian original](https://aura-balance.ru/kak-nauchitsya-rasslablyatsya).
+11. **I Can't Relax and Feel Tense All the Time. What Can I Do?** — Everyday tension and the habit of living on autopilot. A simple practice focuses attention on the sensations of gently opening and closing your hands. [Read in English](https://aura-balance.ru/en-i-cant-relax) · [Russian original](https://aura-balance.ru/ne-mogu-rasslabitsya).
+12. **How Can I Unwind After Work?** — Gentle stretching, comfortable breathing and other ways to shift attention from thoughts to bodily sensations; regular practice can help develop the skill of relaxation. [Read in English](https://aura-balance.ru/en-how-to-relieve-stress-after-work) · [Russian original](https://aura-balance.ru/kak-snyat-stress-posle-raboty).
 13. **Stress Is a Global Problem. Why Have We Forgotten How to Relax?** — International Gallup research shows how widespread everyday stress is. Sergey Moguta describes how people can notice tension and practice relaxation through both physical exercises and psychological awareness. [Read in English](https://aura-balance.ru/en-stress-global-problem) · [Russian original](https://aura-balance.ru/stress-v-mire).
 
 ## About this library
