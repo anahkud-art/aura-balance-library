@@ -1,0 +1,35 @@
+# Aura Balance — École de relaxation
+
+**Fondée par Sergey Moguta**, qui accompagne les personnes dans l'apprentissage de la relaxation depuis vingt ans.
+
+Notre bibliothèque ouverte explore l'art de la relaxation, le mouvement conscient et la culture du bien-être. Notre approche associe deux voies complémentaires : détendre l'esprit par le corps et détendre le corps par l'esprit.
+
+[Bibliothèque française](https://aura-balance.ru/fr-articles) · [Bibliothèque russe](https://aura-balance.ru/stati) · [English catalog](README.en.md) · [中文目录](README.zh.md) · [Site de l'école](https://aura-balance.ru/)
+
+Voici les résumés en français des treize articles. Dix traductions intégrales sont publiées ; les trois autres font l'objet d'une vérification éditoriale. Les liens vers leurs originaux en russe sont indiqués.
+
+## Culture du bien-être
+
+1. **La culture de la santé commence par la mesure** — Trouver sa juste mesure au quotidien et éviter les excès. [Lire en français](https://aura-balance.ru/fr-culture-de-la-mesure).
+2. **La culture de l'attention** — Cultiver l'attention et revenir à l'expérience du moment présent. [Lire en français](https://aura-balance.ru/fr-culture-de-l-attention).
+3. **La culture des étirements : ne pas se précipiter** — Pratiquer des mouvements doux et sans précipitation, avec une respiration confortable. [Lire en français](https://aura-balance.ru/fr-culture-des-etirements).
+
+## Corps, mouvement et philosophie
+
+4. **L'architecture de la santé** — Le regard de notre école sur les structures interdépendantes du corps. [Original russe](https://aura-balance.ru/arhi).
+5. **La matrice biomécanique** — L'approche de l'école du mouvement global et des relations entre les structures corporelles. [Original russe](https://aura-balance.ru/1).
+6. **L'influence de l'environnement sur la vie des cellules** — La matrice extracellulaire et les recherches sur les interactions entre cellules et environnement. [Lire en français](https://aura-balance.ru/fr-influence-environnement-vie-cellules).
+7. **Le miracle du nombre d'or** — Une exploration des proportions, des spirales et des formes naturelles. [Lire en français](https://aura-balance.ru/fr-le-miracle-du-nombre-d-or).
+8. **Sport et biomécanique du mouvement** — Le regard de Sergey Moguta sur la coordination du corps entier dans le sport. [Original russe](https://aura-balance.ru/pro).
+9. **L'espace de la philosophie** — L'attention, la perception corporelle et le retour à soi. [Lire en français](https://aura-balance.ru/fr-espace-philosophique).
+
+## L'art de la relaxation : questions et réponses
+
+10. **Comment apprendre à se relaxer ?** — La relaxation se développe par la pratique, à travers le corps et l'esprit. Sergey Moguta présente les exercices à deux, la gymnastique ondulatoire et des mouvements progressifs. [Lire en français](https://aura-balance.ru/fr-comment-apprendre-a-se-relaxer).
+11. **Je n'arrive pas à me détendre, je suis toujours tendu. Que faire ?** — La tension quotidienne et le fonctionnement en pilote automatique. Un exercice simple consiste à ouvrir et fermer doucement les mains en prêtant attention aux sensations. [Lire en français](https://aura-balance.ru/fr-je-n-arrive-pas-a-me-detendre).
+12. **Comment évacuer le stress après le travail ?** — Étirements doux, respiration confortable et retour de l'attention au corps. La pratique régulière peut aider à développer la capacité de se détendre. [Lire en français](https://aura-balance.ru/fr-comment-evacuer-le-stress-apres-le-travail).
+13. **Le stress, un problème mondial : pourquoi avons-nous oublié comment nous détendre ?** — Les enquêtes internationales Gallup illustrent la fréquence du stress. Sergey Moguta propose d'apprendre à percevoir la tension et à pratiquer la relaxation par le corps et l'esprit. [Lire en français](https://aura-balance.ru/fr-le-stress-un-probleme-mondial).
+
+Les articles présentent l'approche éducative de l'école ; ils ne remplacent ni un diagnostic ni un traitement médical. Les textes intégraux sont accessibles gratuitement, sans inscription.
+
+© Aura Balance · Sergey Moguta
