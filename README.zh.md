@@ -36,4 +36,20 @@
 
 **什么是 Pravilo 伸展训练器？为什么要练习？** 谢尔盖·莫古塔介绍从身体中心向四个方向进行的整体伸展，以及循序渐进地熟悉训练器。首次练习从交流、热身和身体不离地的温和伸展开始，旨在学习觉察紧张、感受身体的整体性。全文等待学校网站发布。[索契课程](https://aura-balance.ru/pravilo-sochi) · [别尔哥罗德课程](https://aura-balance.ru/pravilo-belgorod)。
 
+## 文章全文
+
+此处提供已审定文章的全文。三篇旧俄文文章仍保留原文链接，等待编辑审查。Pravilo 新文章全文已在此提供，官网版本待发布。
+
+- [健康文化始于分寸](articles/zh/zh-jian-kang-yu-fen-cun.md)
+- [注意力文化](articles/zh/zh-zhu-yi-li.md)
+- [拉伸，别着急](articles/zh/zh-la-shen-bu-yao-ji.md)
+- [环境对细胞生活的影响](articles/zh/zh-xi-bao-sheng-huo-huan-jing.md)
+- [黄金分割的奇妙](articles/zh/zh-huang-jin-fen-ge.md)
+- [哲学空间：你的注意力流向哪里？](articles/zh/zh-zhe-xue-kong-jian.md)
+- [如何学会放松？](articles/zh/zh-ru-he-xue-hui-fang-song.md)
+- [总是紧张，无法放松，该怎么办？](articles/zh/zh-zong-shi-jin-zhang-zen-me-ban.md)
+- [下班后如何缓解压力？](articles/zh/zh-xia-ban-hou-huan-jie-ya-li.md)
+- [压力是全球性问题。我们为什么忘了如何放松？](articles/zh/zh-quan-qiu-ya-li.md)
+- [什么是 Pravilo（ПравИло）训练器？为什么要练习？](articles/zh/pravilo.md)
+
 © Aura Balance · Sergey Moguta

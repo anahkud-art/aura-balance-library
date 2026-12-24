@@ -38,4 +38,20 @@ Our materials introduce the school's educational approach to relaxation and move
 
 **What is the Pravilo training apparatus and why practice on it?** Sergey Moguta explains whole-body stretching in four directions from the body's center and a gradual introduction to the equipment. A first session begins with conversation, warm-up and gentle stretching without lifting off the floor. The aim is to learn to notice tension and perceive the body as a whole. The full article is awaiting website publication. [Sessions in Sochi](https://aura-balance.ru/pravilo-sochi) · [Sessions in Belgorod](https://aura-balance.ru/pravilo-belgorod).
 
+## Full article texts
+
+Full text copies of the approved articles. Three legacy Russian articles remain linked above pending editorial review. The new Pravilo article is available here before the website version is published.
+
+- [A Culture of Health Begins with Moderation](articles/en/en-culture-of-moderation.md)
+- [The Culture of Attention](articles/en/en-culture-of-attention.md)
+- [Don’t Rush Your Stretching](articles/en/en-dont-rush-stretching.md)
+- [How the Environment Affects the Life of Cells](articles/en/en-how-environment-affects-cells.md)
+- [The Wonder of the Golden Ratio](articles/en/en-wonder-of-the-golden-ratio.md)
+- [Where Does Your Attention Flow?](articles/en/en-space-of-philosophy.md)
+- [How Can You Learn to Relax?](articles/en/en-how-to-learn-to-relax.md)
+- [I Can’t Relax. I’m Always Tense. What Should I Do?](articles/en/en-i-cant-relax.md)
+- [How Can You Relieve Stress After Work?](articles/en/en-how-to-relieve-stress-after-work.md)
+- [Stress Is a Global Problem. Why Have We Forgotten How to Relax?](articles/en/en-stress-global-problem.md)
+- [What Is the Pravilo Trainer and Why Practise on It?](articles/en/pravilo.md)
+
 © Aura Balance · Sergey Moguta

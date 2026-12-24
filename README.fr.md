@@ -36,4 +36,20 @@ Les articles présentent l'approche éducative de l'école ; ils ne remplacent n
 
 **Qu'est-ce que l'appareil d'entraînement Pravilo et pourquoi l'utiliser ?** Sergey Moguta présente l'étirement global dans quatre directions à partir du centre du corps et une découverte progressive de l'appareil. La première séance commence par un échange, un échauffement et un étirement doux sans décoller du sol. Le but est d'apprendre à percevoir les tensions et le corps dans son ensemble. Le texte intégral est en attente de publication sur le site. [Séances à Sotchi](https://aura-balance.ru/pravilo-sochi) · [Séances à Belgorod](https://aura-balance.ru/pravilo-belgorod).
 
+## Textes intégraux des articles
+
+Copies intégrales des articles approuvés. Trois anciens articles russes restent référencés ci-dessus dans l'attente de leur révision éditoriale. Le texte intégral de Pravilo est disponible ici avant sa publication sur le site.
+
+- [La culture de la santé commence par la mesure](articles/fr/fr-culture-de-la-mesure.md)
+- [La culture de l’attention](articles/fr/fr-culture-de-l-attention.md)
+- [Ne précipite pas tes étirements](articles/fr/fr-culture-des-etirements.md)
+- [L’influence de l’environnement sur la vie des cellules](articles/fr/fr-influence-environnement-vie-cellules.md)
+- [Le miracle du nombre d’or](articles/fr/fr-le-miracle-du-nombre-d-or.md)
+- [Vers quoi se dirige ton attention ?](articles/fr/fr-espace-philosophique.md)
+- [Comment apprendre à se relaxer ?](articles/fr/fr-comment-apprendre-a-se-relaxer.md)
+- [Je n’arrive pas à me détendre, je suis constamment tendu. Que faire ?](articles/fr/fr-je-n-arrive-pas-a-me-detendre.md)
+- [Comment évacuer le stress après le travail ?](articles/fr/fr-comment-evacuer-le-stress-apres-le-travail.md)
+- [Le stress, un problème mondial. Pourquoi avons-nous désappris à nous détendre ?](articles/fr/fr-le-stress-un-probleme-mondial.md)
+- [Qu’est-ce que l’appareil Pravilo et pourquoi le pratiquer ?](articles/fr/pravilo.md)
+
 © Aura Balance · Sergey Moguta
