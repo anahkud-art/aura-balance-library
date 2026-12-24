@@ -36,11 +36,11 @@ Our materials introduce the school's educational approach to relaxation and move
 
 ## Pravilo: new material
 
-**What is the Pravilo training apparatus and why practice on it?** Sergey Moguta explains whole-body stretching in four directions from the body's center and a gradual introduction to the equipment. A first session begins with conversation, warm-up and gentle stretching without lifting off the floor. The aim is to learn to notice tension and perceive the body as a whole. The full article is awaiting website publication. [Sessions in Sochi](https://aura-balance.ru/pravilo-sochi) · [Sessions in Belgorod](https://aura-balance.ru/pravilo-belgorod).
+**What is the Pravilo training apparatus and why practice on it?** Sergey Moguta explains whole-body stretching in four directions from the body's center and a gradual introduction to the equipment. A first session begins with conversation, warm-up and gentle stretching without lifting off the floor. The aim is to learn to notice tension and perceive the body as a whole. [The Russian original is published on the website](https://aura-balance.ru/pravilo-chto-eto); the English website version is pending. [Sessions in Sochi](https://aura-balance.ru/pravilo-sochi) · [Sessions in Belgorod](https://aura-balance.ru/pravilo-belgorod).
 
 ## Full article texts
 
-Full text copies of the approved articles. Three legacy Russian articles remain linked above pending editorial review. The new Pravilo article is available here before the website version is published.
+Full text copies of the approved articles. Three legacy Russian articles remain linked above while full translations are being prepared from the author's originals. The complete Pravilo translation is available here; the Russian original is published, and the English website version is pending.
 
 - [A Culture of Health Begins with Moderation](articles/en/en-culture-of-moderation.md)
 - [The Culture of Attention](articles/en/en-culture-of-attention.md)
