@@ -1,6 +1,8 @@
 # Qu’est-ce que l’appareil Pravilo et pourquoi le pratiquer ?
 
-Texte approuvé ; publication de l'article intégral sur le site en attente.
+Original russe publié : https://aura-balance.ru/pravilo-chto-eto
+
+Traduction française approuvée ; sa publication sur le site est en attente.
 
 Lorsqu’une personne découvre Pravilo (ПравИло) pour la première fois, elle ressent souvent de l’appréhension. Elle voit quatre points de fixation et imagine qu’on va la soulever du sol pour l’étirer dans toutes les directions. Pourtant, dans notre école, la découverte de cet appareil se déroule tout autrement.
 
