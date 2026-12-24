@@ -1,6 +1,8 @@
 # What Is the Pravilo Trainer and Why Practise on It?
 
-Approved text; full article on the official website is awaiting publication.
+Published Russian original: https://aura-balance.ru/pravilo-chto-eto
+
+Approved English translation; publication on the website is pending.
 
 When people see Pravilo for the first time, they are often apprehensive. They see four attachment points and imagine being lifted off the floor and stretched in all directions. At our school, however, the introduction to the equipment takes a very different approach.
 
