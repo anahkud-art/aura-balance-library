@@ -32,4 +32,8 @@
 
 本知识库介绍学校的教育理念和身心练习，不替代医疗诊断或治疗。完整文章可在学校官网免费阅读，无需注册。
 
+## Pravilo 伸展训练器：新文章简介
+
+**什么是 Pravilo 伸展训练器？为什么要练习？** 谢尔盖·莫古塔介绍从身体中心向四个方向进行的整体伸展，以及循序渐进地熟悉训练器。首次练习从交流、热身和身体不离地的温和伸展开始，旨在学习觉察紧张、感受身体的整体性。全文等待学校网站发布。[索契课程](https://aura-balance.ru/pravilo-sochi) · [别尔哥罗德课程](https://aura-balance.ru/pravilo-belgorod)。
+
 © Aura Balance · Sergey Moguta
