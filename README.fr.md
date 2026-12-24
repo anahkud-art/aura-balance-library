@@ -34,11 +34,11 @@ Les articles présentent l'approche éducative de l'école ; ils ne remplacent n
 
 ## Pravilo : nouveau contenu
 
-**Qu'est-ce que l'appareil d'entraînement Pravilo et pourquoi l'utiliser ?** Sergey Moguta présente l'étirement global dans quatre directions à partir du centre du corps et une découverte progressive de l'appareil. La première séance commence par un échange, un échauffement et un étirement doux sans décoller du sol. Le but est d'apprendre à percevoir les tensions et le corps dans son ensemble. Le texte intégral est en attente de publication sur le site. [Séances à Sotchi](https://aura-balance.ru/pravilo-sochi) · [Séances à Belgorod](https://aura-balance.ru/pravilo-belgorod).
+**Qu'est-ce que l'appareil d'entraînement Pravilo et pourquoi l'utiliser ?** Sergey Moguta présente l'étirement global dans quatre directions à partir du centre du corps et une découverte progressive de l'appareil. La première séance commence par un échange, un échauffement et un étirement doux sans décoller du sol. Le but est d'apprendre à percevoir les tensions et le corps dans son ensemble. [L'original russe est publié sur le site](https://aura-balance.ru/pravilo-chto-eto) ; la version française du site est en attente. [Séances à Sotchi](https://aura-balance.ru/pravilo-sochi) · [Séances à Belgorod](https://aura-balance.ru/pravilo-belgorod).
 
 ## Textes intégraux des articles
 
-Copies intégrales des articles approuvés. Trois anciens articles russes restent référencés ci-dessus dans l'attente de leur révision éditoriale. Le texte intégral de Pravilo est disponible ici avant sa publication sur le site.
+Copies intégrales des articles approuvés. Trois anciens articles russes restent référencés ci-dessus pendant la préparation des traductions intégrales à partir des originaux de l'auteur. La traduction intégrale de Pravilo est disponible ici ; l'original russe est publié et la version française du site est en attente.
 
 - [La culture de la santé commence par la mesure](articles/fr/fr-culture-de-la-mesure.md)
 - [La culture de l’attention](articles/fr/fr-culture-de-l-attention.md)
