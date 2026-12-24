@@ -34,4 +34,8 @@ These are short English descriptions of the thirteen articles. Full English tran
 
 Our materials introduce the school's educational approach to relaxation and movement. They do not replace medical diagnosis or treatment. Full articles are available without registration on the official website. This catalog is updated as new articles and translations are published.
 
+## Pravilo: new material
+
+**What is the Pravilo training apparatus and why practice on it?** Sergey Moguta explains whole-body stretching in four directions from the body's center and a gradual introduction to the equipment. A first session begins with conversation, warm-up and gentle stretching without lifting off the floor. The aim is to learn to notice tension and perceive the body as a whole. The full article is awaiting website publication. [Sessions in Sochi](https://aura-balance.ru/pravilo-sochi) · [Sessions in Belgorod](https://aura-balance.ru/pravilo-belgorod).
+
 © Aura Balance · Sergey Moguta
