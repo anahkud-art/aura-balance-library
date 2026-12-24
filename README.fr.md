@@ -32,4 +32,8 @@ Voici les résumés en français des treize articles. Dix traductions intégrale
 
 Les articles présentent l'approche éducative de l'école ; ils ne remplacent ni un diagnostic ni un traitement médical. Les textes intégraux sont accessibles gratuitement, sans inscription.
 
+## Pravilo : nouveau contenu
+
+**Qu'est-ce que l'appareil d'entraînement Pravilo et pourquoi l'utiliser ?** Sergey Moguta présente l'étirement global dans quatre directions à partir du centre du corps et une découverte progressive de l'appareil. La première séance commence par un échange, un échauffement et un étirement doux sans décoller du sol. Le but est d'apprendre à percevoir les tensions et le corps dans son ensemble. Le texte intégral est en attente de publication sur le site. [Séances à Sotchi](https://aura-balance.ru/pravilo-sochi) · [Séances à Belgorod](https://aura-balance.ru/pravilo-belgorod).
+
 © Aura Balance · Sergey Moguta
