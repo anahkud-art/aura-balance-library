@@ -8,7 +8,7 @@
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
 
-目录包含十四篇文章。本仓库提供十一篇完整中文文章，学校中文网站已发布其中十篇。三篇旧文章暂提供俄文原文链接，译文正在准备。Pravilo 中文网页尚待发布。
+本仓库提供十四篇完整中文文章，其中三篇为作者历史文本存档。学校中文网站已发布其中十篇，其余网页尚待发布。
 
 ## 健康文化
 
@@ -19,11 +19,11 @@
 
 ## 身体、运动与哲学
 
-5. **健康的构造**：学校关于身体各个结构相互关联的观点。[俄文原文](https://aura-balance.ru/arhi)。
-6. **生物力学矩阵**：学校对整体运动及身体结构相互关系的理解。[俄文原文](https://aura-balance.ru/1)。
+5. **健康的构造**：学校关于身体各个结构相互关联的观点。[俄文原文](https://aura-balance.ru/arhi)。 [作者存档全文](articles/zh/architecture-of-health.md).
+6. **生物力学矩阵**：学校对整体运动及身体结构相互关系的理解。[俄文原文](https://aura-balance.ru/1)。 [作者存档全文](articles/zh/biomechanics-matrix.md).
 7. **环境如何影响细胞生活**：细胞外基质以及细胞与周围环境相互作用的相关研究。[阅读中文全文](https://aura-balance.ru/zh-xi-bao-sheng-huo-huan-jing)。
 8. **黄金分割的奇妙之处**：探索比例、螺旋与自然形态。[阅读中文全文](https://aura-balance.ru/zh-huang-jin-fen-ge)。
-9. **体育与运动生物力学**：谢尔盖·莫古塔对体育活动中全身协调运动的观点。[俄文原文](https://aura-balance.ru/pro)。
+9. **体育与运动生物力学**：谢尔盖·莫古塔对体育活动中全身协调运动的观点。[俄文原文](https://aura-balance.ru/pro)。 [作者存档全文](articles/zh/pro-sport.md).
 10. **哲学空间**：注意力、身体觉察和回归自我。[阅读中文全文](https://aura-balance.ru/zh-zhe-xue-kong-jian)。
 
 ## 放松的艺术：问与答
@@ -41,14 +41,17 @@
 
 ## 文章全文
 
-此处提供已审定文章的全文。三篇旧俄文文章仍保留原文链接，正根据作者原文准备全文译本。Pravilo 全文译本已在此提供；俄语原文已发布，中文版官网文章待发布。
+此处提供全部十四篇文章全文，包括三篇作者历史存档。官网发布状态另行标注。
 
 - [健康文化始于分寸](articles/zh/zh-jian-kang-yu-fen-cun.md)
 - [注意力文化](articles/zh/zh-zhu-yi-li.md)
 - [拉伸，别着急](articles/zh/zh-la-shen-bu-yao-ji.md)
 - [什么是 Pravilo（ПравИло）训练器？为什么要练习？](articles/zh/pravilo.md)
+- [健康的构造](articles/zh/architecture-of-health.md)
+- [第一课。生物力学矩阵。理论。](articles/zh/biomechanics-matrix.md)
 - [环境对细胞生活的影响](articles/zh/zh-xi-bao-sheng-huo-huan-jing.md)
 - [黄金分割的奇妙](articles/zh/zh-huang-jin-fen-ge.md)
+- [PRO SPORT](articles/zh/pro-sport.md)
 - [哲学空间：你的注意力流向哪里？](articles/zh/zh-zhe-xue-kong-jian.md)
 - [如何学会放松？](articles/zh/zh-ru-he-xue-hui-fang-song.md)
 - [总是紧张，无法放松，该怎么办？](articles/zh/zh-zong-shi-jin-zhang-zen-me-ban.md)
