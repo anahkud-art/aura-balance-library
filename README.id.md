@@ -6,7 +6,7 @@ Penulis: Sergey Moguta. Perpustakaan terbuka tentang seni relaksasi, gerakan den
 
 [Situs sekolah](https://aura-balance.ru/) · [Perpustakaan berbahasa Rusia](https://aura-balance.ru/stati)
 
-Di sini tersedia terjemahan lengkap 11 artikel ke dalam bahasa Indonesia. Tiga artikel lama ditautkan ke naskah asli berbahasa Rusia; terjemahannya sedang disiapkan. Versi bahasa Indonesia belum diterbitkan di situs web sekolah.
+Di sini tersedia teks lengkap 14 artikel dalam bahasa Indonesia, termasuk tiga arsip tulisan penulis. Versi bahasa Indonesia belum diterbitkan di situs web sekolah.
 
 ## Budaya kesehatan
 
@@ -17,11 +17,11 @@ Di sini tersedia terjemahan lengkap 11 artikel ke dalam bahasa Indonesia. Tiga a
 
 ## Tubuh, gerakan, dan filsafat
 
-5. [Arsitektur kesehatan](https://aura-balance.ru/arhi) — Naskah Rusia; terjemahan sedang disiapkan.
-6. [Matriks biomekanika](https://aura-balance.ru/1) — Naskah Rusia; terjemahan sedang disiapkan.
+5. [Arsitektur kesehatan](articles/id/architecture-of-health.md) — Teks arsip lengkap. [Naskah Rusia](https://aura-balance.ru/arhi).
+6. [Matriks biomekanika](articles/id/biomechanics-matrix.md) — Teks arsip lengkap. [Naskah Rusia](https://aura-balance.ru/1).
 7. [Pengaruh lingkungan terhadap kehidupan sel](articles/id/vliyanie-okruzheniya-na-zhizn-kletok.md)
 8. [Keajaiban rasio emas](articles/id/chudo-zolotogo-secheniya.md)
-9. [Olahraga dan biomekanika gerakan](https://aura-balance.ru/pro) — Naskah Rusia; terjemahan sedang disiapkan.
+9. [Olahraga dan biomekanika gerakan](articles/id/pro-sport.md) — Teks arsip lengkap. [Naskah Rusia](https://aura-balance.ru/pro).
 10. [Ke mana perhatianmu mengalir?](articles/id/chu.md)
 
 ## Seni relaksasi: tanya jawab
