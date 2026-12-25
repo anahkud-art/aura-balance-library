@@ -6,7 +6,7 @@ Autor: Sergey Moguta. Biblioteca abierta sobre el arte de la relajación, el mov
 
 [Sitio de la escuela](https://aura-balance.ru/) · [Biblioteca rusa](https://aura-balance.ru/stati)
 
-Aquí están disponibles las traducciones completas de 11 artículos al español. Para los tres artículos históricos se indican los originales rusos; sus traducciones están en preparación. Las versiones en español todavía no se han publicado en el sitio web de la escuela.
+Aquí están disponibles los textos completos de los 14 artículos en español, incluidos tres textos de archivo del autor. Las versiones en español todavía no se han publicado en el sitio web de la escuela.
 
 ## Cultura de la salud
 
@@ -17,11 +17,11 @@ Aquí están disponibles las traducciones completas de 11 artículos al español
 
 ## Cuerpo, movimiento y filosofía
 
-5. [La arquitectura de la salud](https://aura-balance.ru/arhi) — Original ruso; traducción pendiente.
-6. [La matriz biomecánica](https://aura-balance.ru/1) — Original ruso; traducción pendiente.
+5. [La arquitectura de la salud](articles/es/architecture-of-health.md) — Texto íntegro de archivo. [Original ruso](https://aura-balance.ru/arhi).
+6. [La matriz biomecánica](articles/es/biomechanics-matrix.md) — Texto íntegro de archivo. [Original ruso](https://aura-balance.ru/1).
 7. [La influencia del entorno en la vida de las células](articles/es/vliyanie-okruzheniya-na-zhizn-kletok.md)
 8. [El milagro de la proporción áurea](articles/es/chudo-zolotogo-secheniya.md)
-9. [Deporte y biomecánica del movimiento](https://aura-balance.ru/pro) — Original ruso; traducción pendiente.
+9. [Deporte y biomecánica del movimiento](articles/es/pro-sport.md) — Texto íntegro de archivo. [Original ruso](https://aura-balance.ru/pro).
 10. [¿Hacia dónde fluye tu atención?](articles/es/chu.md)
 
 ## El arte de la relajación: preguntas y respuestas
