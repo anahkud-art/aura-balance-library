@@ -8,7 +8,7 @@ Notre bibliothèque ouverte explore l'art de la relaxation, le mouvement conscie
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
 
-Le catalogue présente quatorze articles. Onze textes français intégraux sont disponibles dans ce dépôt, dont dix sur le site français. Les trois anciens articles renvoient à leurs originaux russes pendant la préparation des traductions. La page française de Pravilo reste à publier.
+Le catalogue présente quatorze textes français intégraux, dont trois archives de l'auteur. Dix sont publiés sur le site français ; les autres pages du site restent à publier.
 
 ## Culture du bien-être
 
@@ -19,11 +19,11 @@ Le catalogue présente quatorze articles. Onze textes français intégraux sont 
 
 ## Corps, mouvement et philosophie
 
-5. **L'architecture de la santé** — Le regard de notre école sur les structures interdépendantes du corps. [Original russe](https://aura-balance.ru/arhi).
-6. **La matrice biomécanique** — L'approche de l'école du mouvement global et des relations entre les structures corporelles. [Original russe](https://aura-balance.ru/1).
+5. **L'architecture de la santé** — Le regard de notre école sur les structures interdépendantes du corps. [Original russe](https://aura-balance.ru/arhi). [Texte d’archive intégral](articles/fr/architecture-of-health.md).
+6. **La matrice biomécanique** — L'approche de l'école du mouvement global et des relations entre les structures corporelles. [Original russe](https://aura-balance.ru/1). [Texte d’archive intégral](articles/fr/biomechanics-matrix.md).
 7. **L'influence de l'environnement sur la vie des cellules** — La matrice extracellulaire et les recherches sur les interactions entre cellules et environnement. [Lire en français](https://aura-balance.ru/fr-influence-environnement-vie-cellules).
 8. **Le miracle du nombre d'or** — Une exploration des proportions, des spirales et des formes naturelles. [Lire en français](https://aura-balance.ru/fr-le-miracle-du-nombre-d-or).
-9. **Sport et biomécanique du mouvement** — Le regard de Sergey Moguta sur la coordination du corps entier dans le sport. [Original russe](https://aura-balance.ru/pro).
+9. **Sport et biomécanique du mouvement** — Le regard de Sergey Moguta sur la coordination du corps entier dans le sport. [Original russe](https://aura-balance.ru/pro). [Texte d’archive intégral](articles/fr/pro-sport.md).
 10. **L'espace de la philosophie** — L'attention, la perception corporelle et le retour à soi. [Lire en français](https://aura-balance.ru/fr-espace-philosophique).
 
 ## L'art de la relaxation : questions et réponses
@@ -41,14 +41,17 @@ Les articles présentent l'approche éducative de l'école ; ils ne remplacent n
 
 ## Textes intégraux des articles
 
-Copies intégrales des articles approuvés. Trois anciens articles russes restent référencés ci-dessus pendant la préparation des traductions intégrales à partir des originaux de l'auteur. La traduction intégrale de Pravilo est disponible ici ; l'original russe est publié et la version française du site est en attente.
+Textes intégraux des quatorze articles, dont trois textes d'archive de l’auteur. La publication sur le site est indiquée séparément.
 
 - [La culture de la santé commence par la mesure](articles/fr/fr-culture-de-la-mesure.md)
 - [La culture de l’attention](articles/fr/fr-culture-de-l-attention.md)
 - [Ne précipite pas tes étirements](articles/fr/fr-culture-des-etirements.md)
 - [Qu’est-ce que l’appareil Pravilo et pourquoi le pratiquer ?](articles/fr/pravilo.md)
+- [L'ARCHITECTURE DE LA SANTÉ](articles/fr/architecture-of-health.md)
+- [Première leçon. Matrice de la biomécanique. Théorie.](articles/fr/biomechanics-matrix.md)
 - [L’influence de l’environnement sur la vie des cellules](articles/fr/fr-influence-environnement-vie-cellules.md)
 - [Le miracle du nombre d’or](articles/fr/fr-le-miracle-du-nombre-d-or.md)
+- [PRO SPORT](articles/fr/pro-sport.md)
 - [Vers quoi se dirige ton attention ?](articles/fr/fr-espace-philosophique.md)
 - [Comment apprendre à se relaxer ?](articles/fr/fr-comment-apprendre-a-se-relaxer.md)
 - [Je n’arrive pas à me détendre, je suis constamment tendu. Que faire ?](articles/fr/fr-je-n-arrive-pas-a-me-detendre.md)
