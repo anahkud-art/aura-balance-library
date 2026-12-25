@@ -6,7 +6,7 @@ Autor: Sergey Moguta. Offene Bibliothek über die Kunst der Entspannung, bewusst
 
 [Website der Schule](https://aura-balance.ru/) · [Russische Artikelsammlung](https://aura-balance.ru/stati)
 
-Hier stehen vollständige deutsche Übersetzungen von 11 Artikeln zur Verfügung. Bei drei älteren Texten sind die russischen Originale verlinkt; ihre Übersetzungen werden vorbereitet. Die deutschen Fassungen wurden noch nicht auf der Website der Schule veröffentlicht.
+Hier stehen die vollständigen deutschen Texte aller 14 Artikel zur Verfügung, darunter drei archivierte Autorentexte. Die deutschen Fassungen wurden noch nicht auf der Website der Schule veröffentlicht.
 
 ## Gesundheitskultur
 
@@ -17,11 +17,11 @@ Hier stehen vollständige deutsche Übersetzungen von 11 Artikeln zur Verfügung
 
 ## Körper, Bewegung und Philosophie
 
-5. [Die Architektur der Gesundheit](https://aura-balance.ru/arhi) — Russisches Original; Übersetzung in Vorbereitung.
-6. [Die Biomechanik-Matrix](https://aura-balance.ru/1) — Russisches Original; Übersetzung in Vorbereitung.
+5. [Die Architektur der Gesundheit](articles/de/architecture-of-health.md) — Vollständiger Archivtext. [Russisches Original](https://aura-balance.ru/arhi).
+6. [Die Biomechanik-Matrix](articles/de/biomechanics-matrix.md) — Vollständiger Archivtext. [Russisches Original](https://aura-balance.ru/1).
 7. [Der Einfluss der Umgebung auf das Leben der Zellen](articles/de/vliyanie-okruzheniya-na-zhizn-kletok.md)
 8. [Das Wunder des Goldenen Schnitts](articles/de/chudo-zolotogo-secheniya.md)
-9. [Sport und Biomechanik der Bewegung](https://aura-balance.ru/pro) — Russisches Original; Übersetzung in Vorbereitung.
+9. [Sport und Biomechanik der Bewegung](articles/de/pro-sport.md) — Vollständiger Archivtext. [Russisches Original](https://aura-balance.ru/pro).
 10. [Wohin fließt deine Aufmerksamkeit?](articles/de/chu.md)
 
 ## Die Kunst der Entspannung: Fragen und Antworten
