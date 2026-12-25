@@ -8,7 +8,7 @@ The open library explores the art of relaxation, mindful movement, and everyday 
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
 
-The catalog lists fourteen articles. Eleven complete English texts are available in this repository; ten have been published on the English website. Three legacy Russian texts are linked to their originals while translations are being prepared. The English Pravilo website page is pending.
+The catalog lists fourteen complete English texts in this repository, including three archival authorial materials. Ten have been published on the English website; the remaining website editions are pending.
 
 ## A culture of wellbeing
 
@@ -19,11 +19,11 @@ The catalog lists fourteen articles. Eleven complete English texts are available
 
 ## Body, movement and philosophy
 
-5. **The Architecture of Health** — The school's perspective on the interconnected structures of the body. [Russian original](https://aura-balance.ru/arhi).
-6. **The Biomechanics Matrix** — The school's holistic approach to movement and the relationships between bodily structures. [Russian original](https://aura-balance.ru/1).
+5. **The Architecture of Health** — The school's perspective on the interconnected structures of the body. [Russian original](https://aura-balance.ru/arhi). [Full archival text](articles/en/architecture-of-health.md).
+6. **The Biomechanics Matrix** — The school's holistic approach to movement and the relationships between bodily structures. [Russian original](https://aura-balance.ru/1). [Full archival text](articles/en/biomechanics-matrix.md).
 7. **How the Environment Affects Cell Life** — The extracellular matrix and research into how cells interact with their surroundings. [Read in English](https://aura-balance.ru/en-how-environment-affects-cells) · [Russian original](https://aura-balance.ru/vliyanie-okruzheniya-na-zhizn-kletok).
 8. **The Wonder of the Golden Ratio** — An exploration of proportions, spirals and natural forms. [Read in English](https://aura-balance.ru/en-wonder-of-the-golden-ratio) · [Russian original](https://aura-balance.ru/chudo-zolotogo-secheniya).
-9. **Sport and the Biomechanics of Movement** — Sergey Moguta's perspective on whole-body coordination in sport. [Russian original](https://aura-balance.ru/pro).
+9. **Sport and the Biomechanics of Movement** — Sergey Moguta's perspective on whole-body coordination in sport. [Russian original](https://aura-balance.ru/pro). [Full archival text](articles/en/pro-sport.md).
 10. **A Space for Philosophy** — Attention, bodily awareness and returning to oneself. [Read in English](https://aura-balance.ru/en-space-of-philosophy) · [Russian original](https://aura-balance.ru/chu).
 
 ## The art of relaxation: questions and answers
@@ -43,14 +43,17 @@ Our materials introduce the school's educational approach to relaxation and move
 
 ## Full article texts
 
-Full text copies of the approved articles. Three legacy Russian articles remain linked above while full translations are being prepared from the author's originals. The complete Pravilo translation is available here; the Russian original is published, and the English website version is pending.
+Complete copies of all fourteen articles, including three archival authorial texts. Website publication status is shown separately.
 
 - [A Culture of Health Begins with Moderation](articles/en/en-culture-of-moderation.md)
 - [The Culture of Attention](articles/en/en-culture-of-attention.md)
 - [Don’t Rush Your Stretching](articles/en/en-dont-rush-stretching.md)
 - [What Is the Pravilo Trainer and Why Practise on It?](articles/en/pravilo.md)
+- [ARCHITECTURE OF HEALTH](articles/en/architecture-of-health.md)
+- [First lesson. Biomechanics Matrix. Theory.](articles/en/biomechanics-matrix.md)
 - [How the Environment Affects the Life of Cells](articles/en/en-how-environment-affects-cells.md)
 - [The Wonder of the Golden Ratio](articles/en/en-wonder-of-the-golden-ratio.md)
+- [PRO SPORT](articles/en/pro-sport.md)
 - [Where Does Your Attention Flow?](articles/en/en-space-of-philosophy.md)
 - [How Can You Learn to Relax?](articles/en/en-how-to-learn-to-relax.md)
 - [I Can’t Relax. I’m Always Tense. What Should I Do?](articles/en/en-i-cant-relax.md)
