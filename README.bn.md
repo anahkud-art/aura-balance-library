@@ -1,0 +1,36 @@
+# Aura Balance — শিথিলকরণের বিদ্যালয়
+
+লেখক: সের্গেই মোগুতা (Sergey Moguta)। শিথিলকরণের শিল্প, সচেতন চলাচল ও স্বাস্থ্যের সংস্কৃতি নিয়ে মুক্ত গ্রন্থাগার।
+
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+
+[বিদ্যালয়ের ওয়েবসাইট](https://aura-balance.ru/) · [রুশ নিবন্ধের গ্রন্থাগার](https://aura-balance.ru/stati)
+
+এখানে ১১টি নিবন্ধের পূর্ণ বাংলা অনুবাদ রয়েছে। তিনটি পুরোনো নিবন্ধের রুশ মূলের লিঙ্ক দেওয়া হয়েছে; অনুবাদ প্রস্তুত হচ্ছে। বিদ্যালয়ের ওয়েবসাইটে বাংলা সংস্করণ এখনও প্রকাশিত হয়নি।
+
+## স্বাস্থ্যের সংস্কৃতি
+
+1. [স্বাস্থ্যের সংস্কৃতি শুরু হয় পরিমিতি থেকে](articles/bn/kultura-mery.md)
+2. [মনোযোগের সংস্কৃতি](articles/bn/kultura-vnimaniya.md)
+3. [স্ট্রেচিংয়ে তাড়াহুড়ো কোরো না](articles/bn/kultura-rastyazheniya.md)
+4. [প্রাভিলো (ПравИло) প্রশিক্ষণযন্ত্র কী এবং এতে অনুশীলন কেন করবেন?](articles/bn/pravilo.md)
+
+## শরীর, চলাচল ও দর্শন
+
+5. [স্বাস্থ্যের স্থাপত্য](https://aura-balance.ru/arhi) — রুশ মূল; অনুবাদ প্রস্তুত হচ্ছে.
+6. [বায়োমেকানিক্স ম্যাট্রিক্স](https://aura-balance.ru/1) — রুশ মূল; অনুবাদ প্রস্তুত হচ্ছে.
+7. [কোষের জীবনে পারিপার্শ্বিক পরিবেশের প্রভাব](articles/bn/vliyanie-okruzheniya-na-zhizn-kletok.md)
+8. [সোনালি অনুপাতের বিস্ময়](articles/bn/chudo-zolotogo-secheniya.md)
+9. [খেলাধুলা ও চলাচলের বায়োমেকানিক্স](https://aura-balance.ru/pro) — রুশ মূল; অনুবাদ প্রস্তুত হচ্ছে.
+10. [তোমার মনোযোগ কোন দিকে প্রবাহিত হয়?](articles/bn/chu.md)
+
+## শিথিলকরণের শিল্প: প্রশ্ন ও উত্তর
+
+11. [কীভাবে শিথিল হতে শেখা যায়?](articles/bn/kak-nauchitsya-rasslablyatsya.md)
+12. [আমি শিথিল হতে পারছি না, সব সময় টানটান থাকি। কী করব?](articles/bn/ne-mogu-rasslabitsya.md)
+13. [কাজের পরে মানসিক চাপ কীভাবে কমাবেন?](articles/bn/kak-snyat-stress-posle-raboty.md)
+14. [মানসিক চাপ সারা বিশ্বের সমস্যা। আমরা কীভাবে শিথিল হতে হয় তা ভুলে গেলাম কেন?](articles/bn/stress-v-mire.md)
+
+বিদ্যালয়ের উপকরণ লেখকের দৃষ্টিভঙ্গি তুলে ধরে; এগুলি চিকিৎসাগত রোগনির্ণয় বা চিকিৎসার বিকল্প নয়।
+
+© Aura Balance · Сергей Могута / Sergey Moguta
