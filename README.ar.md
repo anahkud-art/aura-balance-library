@@ -1,0 +1,36 @@
+# Aura Balance — مدرسة الاسترخاء
+
+المؤلف: سيرغي موغوتا (Sergey Moguta). مكتبة مفتوحة عن فن الاسترخاء والحركة الواعية وثقافة الصحة.
+
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+
+[موقع المدرسة](https://aura-balance.ru/) · [مكتبة المقالات الروسية](https://aura-balance.ru/stati)
+
+تتوفر هنا الترجمات العربية الكاملة لإحدى عشرة مقالة. أما المقالات التاريخية الثلاث فتجد روابط نصوصها الروسية الأصلية ريثما تُعدّ ترجماتها. لم تُنشر النسخ العربية بعد على موقع المدرسة.
+
+## ثقافة الصحة
+
+1. [تبدأ ثقافة الصحة بمعرفة القدر الكافي](articles/ar/kultura-mery.md)
+2. [ثقافة الانتباه](articles/ar/kultura-vnimaniya.md)
+3. [لا تتعجل في التمدد](articles/ar/kultura-rastyazheniya.md)
+4. [ما جهاز التدريب برافيلو (ПравИло) ولماذا نتمرن عليه؟](articles/ar/pravilo.md)
+
+## الجسد والحركة والفلسفة
+
+5. [هندسة الصحة](https://aura-balance.ru/arhi) — الأصل الروسي؛ الترجمة قيد الإعداد.
+6. [مصفوفة الميكانيكا الحيوية](https://aura-balance.ru/1) — الأصل الروسي؛ الترجمة قيد الإعداد.
+7. [تأثير البيئة المحيطة في حياة الخلايا](articles/ar/vliyanie-okruzheniya-na-zhizn-kletok.md)
+8. [معجزة النسبة الذهبية](articles/ar/chudo-zolotogo-secheniya.md)
+9. [الرياضة والميكانيكا الحيوية للحركة](https://aura-balance.ru/pro) — الأصل الروسي؛ الترجمة قيد الإعداد.
+10. [إلى أين يتدفق انتباهك؟](articles/ar/chu.md)
+
+## فن الاسترخاء: أسئلة وأجوبة
+
+11. [كيف نتعلم الاسترخاء؟](articles/ar/kak-nauchitsya-rasslablyatsya.md)
+12. [لا أستطيع الاسترخاء، وأنا في توتر مستمر. ماذا أفعل؟](articles/ar/ne-mogu-rasslabitsya.md)
+13. [كيف تتخلص من التوتر بعد العمل؟](articles/ar/kak-snyat-stress-posle-raboty.md)
+14. [التوتر مشكلة العالم كله. لماذا نسينا كيف نسترخي؟](articles/ar/stress-v-mire.md)
+
+تعرض مواد المدرسة نهج المؤلف؛ وهي لا تحل محل التشخيص الطبي أو العلاج.
+
+© Aura Balance · Сергей Могута / Sergey Moguta
