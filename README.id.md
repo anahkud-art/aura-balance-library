@@ -1,0 +1,36 @@
+# Aura Balance — Sekolah Relaksasi
+
+Penulis: Sergey Moguta. Perpustakaan terbuka tentang seni relaksasi, gerakan dengan kesadaran, dan budaya kesehatan.
+
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+
+[Situs sekolah](https://aura-balance.ru/) · [Perpustakaan berbahasa Rusia](https://aura-balance.ru/stati)
+
+Di sini tersedia terjemahan lengkap 11 artikel ke dalam bahasa Indonesia. Tiga artikel lama ditautkan ke naskah asli berbahasa Rusia; terjemahannya sedang disiapkan. Versi bahasa Indonesia belum diterbitkan di situs web sekolah.
+
+## Budaya kesehatan
+
+1. [Budaya kesehatan dimulai dari ukuran yang tepat](articles/id/kultura-mery.md)
+2. [Budaya perhatian](articles/id/kultura-vnimaniya.md)
+3. [Jangan terburu-buru saat meregangkan tubuh](articles/id/kultura-rastyazheniya.md)
+4. [Apa itu alat latihan Pravilo dan mengapa berlatih dengannya?](articles/id/pravilo.md)
+
+## Tubuh, gerakan, dan filsafat
+
+5. [Arsitektur kesehatan](https://aura-balance.ru/arhi) — Naskah Rusia; terjemahan sedang disiapkan.
+6. [Matriks biomekanika](https://aura-balance.ru/1) — Naskah Rusia; terjemahan sedang disiapkan.
+7. [Pengaruh lingkungan terhadap kehidupan sel](articles/id/vliyanie-okruzheniya-na-zhizn-kletok.md)
+8. [Keajaiban rasio emas](articles/id/chudo-zolotogo-secheniya.md)
+9. [Olahraga dan biomekanika gerakan](https://aura-balance.ru/pro) — Naskah Rusia; terjemahan sedang disiapkan.
+10. [Ke mana perhatianmu mengalir?](articles/id/chu.md)
+
+## Seni relaksasi: tanya jawab
+
+11. [Bagaimana cara belajar rileks?](articles/id/kak-nauchitsya-rasslablyatsya.md)
+12. [Saya tidak bisa rileks, selalu tegang. Apa yang harus dilakukan?](articles/id/ne-mogu-rasslabitsya.md)
+13. [Bagaimana meredakan stres setelah bekerja?](articles/id/kak-snyat-stress-posle-raboty.md)
+14. [Stres adalah masalah dunia. Mengapa kita lupa cara untuk rileks?](articles/id/stress-v-mire.md)
+
+Materi sekolah memperkenalkan pendekatan penulis; materi ini tidak menggantikan diagnosis atau pengobatan medis.
+
+© Aura Balance · Сергей Могута / Sergey Moguta
