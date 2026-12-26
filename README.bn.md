@@ -2,7 +2,7 @@
 
 লেখক: সের্গেই মোগুতা (Sergey Moguta)। শিথিলকরণের শিল্প, সচেতন চলাচল ও স্বাস্থ্যের সংস্কৃতি নিয়ে মুক্ত গ্রন্থাগার।
 
-[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
 [বিদ্যালয়ের ওয়েবসাইট](https://aura-balance.ru/) · [রুশ নিবন্ধের গ্রন্থাগার](https://aura-balance.ru/stati)
 

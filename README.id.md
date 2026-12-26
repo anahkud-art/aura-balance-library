@@ -2,7 +2,7 @@
 
 Penulis: Sergey Moguta. Perpustakaan terbuka tentang seni relaksasi, gerakan dengan kesadaran, dan budaya kesehatan.
 
-[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
 [Situs sekolah](https://aura-balance.ru/) · [Perpustakaan berbahasa Rusia](https://aura-balance.ru/stati)
 

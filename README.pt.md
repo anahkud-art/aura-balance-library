@@ -2,7 +2,7 @@
 
 Autor: Sergey Moguta. Biblioteca aberta sobre a arte do relaxamento, o movimento consciente e a cultura da saúde.
 
-[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
 [Site da escola](https://aura-balance.ru/) · [Biblioteca em russo](https://aura-balance.ru/stati)
 

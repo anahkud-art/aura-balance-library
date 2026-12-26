@@ -2,7 +2,7 @@
 
 लेखक: सर्गेई मोगुता (Sergey Moguta)। विश्राम की कला, सचेत गति और स्वास्थ्य की संस्कृति पर खुला पुस्तकालय।
 
-[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
 [विद्यालय की वेबसाइट](https://aura-balance.ru/) · [रूसी लेखों की सूची](https://aura-balance.ru/stati)
 

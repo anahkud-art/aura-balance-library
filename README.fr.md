@@ -6,7 +6,7 @@ Notre bibliothèque ouverte explore l'art de la relaxation, le mouvement conscie
 
 [Bibliothèque française](https://aura-balance.ru/fr-articles) · [Bibliothèque russe](https://aura-balance.ru/stati) · [Site de l'école](https://aura-balance.ru/)
 
-[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
+[Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
 Le catalogue présente quinze textes français intégraux, dont trois archives de l'auteur. Les quinze sont publiés sur le site français.
 
