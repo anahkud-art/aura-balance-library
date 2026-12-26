@@ -8,7 +8,7 @@ The open library explores the art of relaxation, mindful movement, and everyday 
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
 
-The catalog lists fourteen complete English texts in this repository, including three archival authorial materials. Ten have been published on the English website; the remaining website editions are pending.
+The catalog lists fifteen complete English texts in this repository, including three archival authorial materials. Fourteen are published on the English website; the new article is available here pending website publication.
 
 ## A culture of wellbeing
 
@@ -32,6 +32,7 @@ The catalog lists fourteen complete English texts in this repository, including 
 12. **I Can't Relax and Feel Tense All the Time. What Can I Do?** — Everyday tension and the habit of living on autopilot. A simple practice focuses attention on the sensations of gently opening and closing your hands. [Read in English](https://aura-balance.ru/en-i-cant-relax) · [Russian original](https://aura-balance.ru/ne-mogu-rasslabitsya).
 13. **How Can I Unwind After Work?** — Gentle stretching, comfortable breathing and other ways to shift attention from thoughts to bodily sensations; regular practice can help develop the skill of relaxation. [Read in English](https://aura-balance.ru/en-how-to-relieve-stress-after-work) · [Russian original](https://aura-balance.ru/kak-snyat-stress-posle-raboty).
 14. **Stress Is a Global Problem. Why Have We Forgotten How to Relax?** — International Gallup research shows how widespread everyday stress is. Sergey Moguta describes how people can notice tension and practice relaxation through both physical exercises and psychological awareness. [Read in English](https://aura-balance.ru/en-stress-global-problem) · [Russian original](https://aura-balance.ru/stress-v-mire).
+15. [Afraid to Try Pravilo? What Happens in the First Session?](articles/en/pravilo-first-session.md) — The new article is available here; website publication is pending.
 
 ## About this library
 
@@ -43,12 +44,13 @@ Our materials introduce the school's educational approach to relaxation and move
 
 ## Full article texts
 
-Complete copies of all fourteen articles, including three archival authorial texts. Website publication status is shown separately.
+Complete copies of all fifteen articles, including three archival authorial texts. Website publication status is shown separately.
 
 - [A Culture of Health Begins with Moderation](articles/en/en-culture-of-moderation.md)
 - [The Culture of Attention](articles/en/en-culture-of-attention.md)
 - [Don’t Rush Your Stretching](articles/en/en-dont-rush-stretching.md)
 - [What Is the Pravilo Trainer and Why Practise on It?](articles/en/pravilo.md)
+- [Afraid to Try Pravilo? What Happens in the First Session?](articles/en/pravilo-first-session.md)
 - [ARCHITECTURE OF HEALTH](articles/en/architecture-of-health.md)
 - [First lesson. Biomechanics Matrix. Theory.](articles/en/biomechanics-matrix.md)
 - [How the Environment Affects the Life of Cells](articles/en/en-how-environment-affects-cells.md)

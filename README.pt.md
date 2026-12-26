@@ -6,7 +6,7 @@ Autor: Sergey Moguta. Biblioteca aberta sobre a arte do relaxamento, o movimento
 
 [Site da escola](https://aura-balance.ru/) · [Biblioteca em russo](https://aura-balance.ru/stati)
 
-Aqui estão disponíveis os textos integrais dos 14 artigos em português, incluindo três textos de arquivo do autor. As versões em português ainda não foram publicadas no site da escola.
+Aqui estão disponíveis os textos integrais dos 15 artigos em português, incluindo três textos de arquivo do autor. Quatorze artigos estão publicados no site; o novo artigo está disponível aqui.
 
 ## Cultura da saúde
 
@@ -30,6 +30,7 @@ Aqui estão disponíveis os textos integrais dos 14 artigos em português, inclu
 12. [Não consigo relaxar, estou sempre em tensão. O que fazer?](articles/pt/ne-mogu-rasslabitsya.md)
 13. [Como aliviar o estresse depois do trabalho?](articles/pt/kak-snyat-stress-posle-raboty.md)
 14. [O estresse é um problema mundial. Por que esquecemos como relaxar?](articles/pt/stress-v-mire.md)
+15. [Tem medo de praticar no Pravilo? Como é a primeira sessão de treino](articles/pt/pravilo-first-session.md) — O novo artigo está disponível aqui; a publicação no site está em preparação.
 
 Os materiais da escola apresentam a abordagem do autor; não substituem o diagnóstico nem o tratamento médico.
 

@@ -6,7 +6,7 @@ Autor: Sergey Moguta. Biblioteca abierta sobre el arte de la relajación, el mov
 
 [Sitio de la escuela](https://aura-balance.ru/) · [Biblioteca rusa](https://aura-balance.ru/stati)
 
-Aquí están disponibles los textos completos de los 14 artículos en español, incluidos tres textos de archivo del autor. Las versiones en español todavía no se han publicado en el sitio web de la escuela.
+Aquí están disponibles los textos completos de los 15 artículos en español, incluidos tres textos de archivo del autor. Catorce artículos están publicados en el sitio web; el nuevo texto está disponible aquí.
 
 ## Cultura de la salud
 
@@ -30,6 +30,7 @@ Aquí están disponibles los textos completos de los 14 artículos en español, 
 12. [No consigo relajarme, estoy siempre en tensión. ¿Qué hago?](articles/es/ne-mogu-rasslabitsya.md)
 13. [¿Cómo aliviar el estrés después del trabajo?](articles/es/kak-snyat-stress-posle-raboty.md)
 14. [El estrés es un problema mundial. ¿Por qué hemos olvidado cómo relajarnos?](articles/es/stress-v-mire.md)
+15. [¿Te da miedo probar Pravilo? ¿Cómo es la primera sesión?](articles/es/pravilo-first-session.md) — El nuevo artículo está disponible aquí; su publicación en el sitio está pendiente.
 
 Los materiales de la escuela presentan el enfoque del autor; no sustituyen el diagnóstico ni el tratamiento médico.
 

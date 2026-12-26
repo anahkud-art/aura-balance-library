@@ -8,7 +8,7 @@
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
 
-本仓库提供十四篇完整中文文章，其中三篇为作者历史文本存档。学校中文网站已发布其中十篇，其余网页尚待发布。
+本仓库提供十五篇完整中文文章，其中三篇为作者历史文本存档。学校中文网站已发布其中十四篇；新文章的官网版本正在准备。
 
 ## 健康文化
 
@@ -32,6 +32,7 @@
 12. **总是紧张、无法放松，该怎么办？** 认识日常紧张和自动驾驶式生活的习惯。尝试温和地张开和握拢双手，将注意力放回身体感受。[阅读中文全文](https://aura-balance.ru/zh-zong-shi-jin-zhang-zen-me-ban)。
 13. **下班后如何缓解压力？** 通过轻柔的伸展、舒适的呼吸和规律练习，让注意力从思绪回到身体。[阅读中文全文](https://aura-balance.ru/zh-xia-ban-hou-huan-jie-ya-li)。
 14. **压力是全球性问题：为什么我们忘了如何放松？** 结合盖洛普国际调查，讨论日常压力以及如何通过身体练习和心理觉察培养放松能力。[阅读中文全文](https://aura-balance.ru/zh-quan-qiu-ya-li)。
+15. [害怕去练习 Pravilo（ПравИло）？第一次训练课是怎样进行的？](articles/zh/pravilo-first-session.md) — 新文章已在此发布，官网版本正在准备。
 
 本知识库介绍学校的教育理念和身心练习，不替代医疗诊断或治疗。完整文章可在学校官网免费阅读，无需注册。
 
@@ -41,12 +42,13 @@
 
 ## 文章全文
 
-此处提供全部十四篇文章全文，包括三篇作者历史存档。官网发布状态另行标注。
+此处提供全部十五篇文章全文，包括三篇作者历史存档。官网发布状态另行标注。
 
 - [健康文化始于分寸](articles/zh/zh-jian-kang-yu-fen-cun.md)
 - [注意力文化](articles/zh/zh-zhu-yi-li.md)
 - [拉伸，别着急](articles/zh/zh-la-shen-bu-yao-ji.md)
 - [什么是 Pravilo（ПравИло）训练器？为什么要练习？](articles/zh/pravilo.md)
+- [害怕去练习 Pravilo（ПравИло）？第一次训练课是怎样进行的？](articles/zh/pravilo-first-session.md)
 - [健康的构造](articles/zh/architecture-of-health.md)
 - [第一课。生物力学矩阵。理论。](articles/zh/biomechanics-matrix.md)
 - [环境对细胞生活的影响](articles/zh/zh-xi-bao-sheng-huo-huan-jing.md)
