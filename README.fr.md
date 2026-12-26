@@ -8,7 +8,7 @@ Notre bibliothèque ouverte explore l'art de la relaxation, le mouvement conscie
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md)
 
-Le catalogue présente quinze textes français intégraux, dont trois archives de l'auteur. Quatorze sont publiés sur le site français ; la publication du nouvel article est en préparation.
+Le catalogue présente quinze textes français intégraux, dont trois archives de l'auteur. Les quinze sont publiés sur le site français.
 
 ## Culture du bien-être
 
@@ -32,7 +32,7 @@ Le catalogue présente quinze textes français intégraux, dont trois archives d
 12. **Je n'arrive pas à me détendre, je suis toujours tendu. Que faire ?** — La tension quotidienne et le fonctionnement en pilote automatique. Un exercice simple consiste à ouvrir et fermer doucement les mains en prêtant attention aux sensations. [Lire en français](https://aura-balance.ru/fr-je-n-arrive-pas-a-me-detendre).
 13. **Comment évacuer le stress après le travail ?** — Étirements doux, respiration confortable et retour de l'attention au corps. La pratique régulière peut aider à développer la capacité de se détendre. [Lire en français](https://aura-balance.ru/fr-comment-evacuer-le-stress-apres-le-travail).
 14. **Le stress, un problème mondial : pourquoi avons-nous oublié comment nous détendre ?** — Les enquêtes internationales Gallup illustrent la fréquence du stress. Sergey Moguta propose d'apprendre à percevoir la tension et à pratiquer la relaxation par le corps et l'esprit. [Lire en français](https://aura-balance.ru/fr-le-stress-un-probleme-mondial).
-15. [Vous avez peur d’essayer le Pravilo ? Comment se déroule la première séance ?](articles/fr/pravilo-first-session.md) — Le nouvel article est disponible ici ; sa publication sur le site est en préparation.
+15. [Vous avez peur d’essayer le Pravilo ? Comment se déroule la première séance ?](articles/fr/pravilo-first-session.md) — [Texte intégral sur le site](https://aura-balance.ru/fr-pravilo-first-session)
 
 Les articles présentent l'approche éducative de l'école ; ils ne remplacent ni un diagnostic ni un traitement médical. Les textes intégraux sont accessibles gratuitement, sans inscription.
 

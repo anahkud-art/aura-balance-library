@@ -40,4 +40,4 @@ Pravilo tidak menuntut Anda untuk membuktikan keberanian atau menahan ketegangan
 
 [Situs sekolah](https://aura-balance.ru/) · [Sesi di Sochi](https://aura-balance.ru/pravilo-sochi) · [Sesi di Belgorod](https://aura-balance.ru/pravilo-belgorod)
 
-Artikel baru tersedia di sini; publikasi di situs sedang disiapkan.
+[Artikel lengkap di situs](https://aura-balance.ru/id-pravilo-first-session)

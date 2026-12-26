@@ -40,4 +40,4 @@ Le Pravilo ne vous demande ni de prouver votre courage ni de supporter la tensio
 
 [Site de l’école](https://aura-balance.ru/) · [Séances à Sotchi](https://aura-balance.ru/pravilo-sochi) · [Séances à Belgorod](https://aura-balance.ru/pravilo-belgorod)
 
-Le nouvel article est disponible ici ; sa publication sur le site est en préparation.
+[Texte intégral sur le site](https://aura-balance.ru/fr-pravilo-first-session)

@@ -40,4 +40,4 @@
 
 [مدرسے کی ویب سائٹ](https://aura-balance.ru/) · [سوچی میں تربیتی نشستیں](https://aura-balance.ru/pravilo-sochi) · [بیلگورود میں تربیتی نشستیں](https://aura-balance.ru/pravilo-belgorod)
 
-نیا مضمون یہاں دستیاب ہے؛ ویب سائٹ پر اشاعت کی تیاری جاری ہے۔
+[ویب سائٹ پر مکمل مضمون](https://aura-balance.ru/ur-pravilo-first-session)

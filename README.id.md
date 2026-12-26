@@ -6,7 +6,7 @@ Penulis: Sergey Moguta. Perpustakaan terbuka tentang seni relaksasi, gerakan den
 
 [Situs sekolah](https://aura-balance.ru/) · [Perpustakaan berbahasa Rusia](https://aura-balance.ru/stati)
 
-Di sini tersedia teks lengkap 15 artikel dalam bahasa Indonesia, termasuk tiga arsip tulisan penulis. Empat belas artikel telah diterbitkan di situs sekolah; artikel baru tersedia di sini.
+Di sini tersedia teks lengkap 15 artikel dalam bahasa Indonesia, termasuk tiga arsip tulisan penulis. Kelima belas artikel telah diterbitkan di situs sekolah.
 
 ## Budaya kesehatan
 
@@ -30,7 +30,7 @@ Di sini tersedia teks lengkap 15 artikel dalam bahasa Indonesia, termasuk tiga a
 12. [Saya tidak bisa rileks, selalu tegang. Apa yang harus dilakukan?](articles/id/ne-mogu-rasslabitsya.md)
 13. [Bagaimana meredakan stres setelah bekerja?](articles/id/kak-snyat-stress-posle-raboty.md)
 14. [Stres adalah masalah dunia. Mengapa kita lupa cara untuk rileks?](articles/id/stress-v-mire.md)
-15. [Takut berlatih dengan Pravilo? Bagaimana sesi latihan pertama berlangsung](articles/id/pravilo-first-session.md) — Artikel baru tersedia di sini; publikasi di situs sedang disiapkan.
+15. [Takut berlatih dengan Pravilo? Bagaimana sesi latihan pertama berlangsung](articles/id/pravilo-first-session.md) — [Artikel lengkap di situs](https://aura-balance.ru/id-pravilo-first-session)
 
 Materi sekolah memperkenalkan pendekatan penulis; materi ini tidak menggantikan diagnosis atau pengobatan medis.
 

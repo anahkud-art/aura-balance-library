@@ -40,4 +40,4 @@ Pravilo does not require you to prove your courage or endure tension. Come and g
 
 [School website](https://aura-balance.ru/) · [Sessions in Sochi](https://aura-balance.ru/pravilo-sochi) · [Sessions in Belgorod](https://aura-balance.ru/pravilo-belgorod)
 
-The new article is available here; website publication is pending.
+[Full article on the website](https://aura-balance.ru/en-pravilo-first-session)

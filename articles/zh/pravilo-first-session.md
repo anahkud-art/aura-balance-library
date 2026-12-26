@@ -40,4 +40,4 @@ Pravilo 并不要求你证明自己的勇气，也不要求你忍受紧张。欢
 
 [学校网站](https://aura-balance.ru/) · [索契训练课](https://aura-balance.ru/pravilo-sochi) · [别尔哥罗德训练课](https://aura-balance.ru/pravilo-belgorod)
 
-新文章已在此发布，官网版本正在准备。
+[官网全文](https://aura-balance.ru/zh-pravilo-first-session)

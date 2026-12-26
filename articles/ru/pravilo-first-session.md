@@ -40,4 +40,4 @@
 
 [Сайт школы](https://aura-balance.ru/) · [Занятия в Сочи](https://aura-balance.ru/pravilo-sochi) · [Занятия в Белгороде](https://aura-balance.ru/pravilo-belgorod)
 
-Новая статья пока в библиотеке GitHub; публикация на сайте готовится.
+[Полный текст на сайте](https://aura-balance.ru/pravilo-first-session)

@@ -40,4 +40,4 @@
 
 [موقع المدرسة](https://aura-balance.ru/) · [حصص في سوتشي](https://aura-balance.ru/pravilo-sochi) · [حصص في بيلغورود](https://aura-balance.ru/pravilo-belgorod)
 
-المقال الجديد متاح هنا، ويُعدّ للنشر على الموقع.
+[النص الكامل على الموقع](https://aura-balance.ru/ar-pravilo-first-session)

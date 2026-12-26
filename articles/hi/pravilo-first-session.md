@@ -40,4 +40,4 @@
 
 [विद्यालय की वेबसाइट](https://aura-balance.ru/) · [सोची में प्रशिक्षण](https://aura-balance.ru/pravilo-sochi) · [बेलगोरोद में प्रशिक्षण](https://aura-balance.ru/pravilo-belgorod)
 
-नया लेख यहाँ उपलब्ध है; वेबसाइट पर उसका प्रकाशन तैयार किया जा रहा है।
+[वेबसाइट पर पूरा लेख](https://aura-balance.ru/hi-pravilo-first-session)

@@ -40,4 +40,4 @@ Pravilo verlangt von Ihnen nicht, Ihren Mut zu beweisen oder Anspannung auszuhal
 
 [Website der Schule](https://aura-balance.ru/) · [Training in Sotschi](https://aura-balance.ru/pravilo-sochi) · [Training in Belgorod](https://aura-balance.ru/pravilo-belgorod)
 
-Der neue Artikel ist hier verfügbar; die Veröffentlichung auf der Website wird vorbereitet.
+[Vollständiger Artikel auf der Website](https://aura-balance.ru/de-pravilo-first-session)
