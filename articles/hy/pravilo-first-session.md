@@ -40,4 +40,4 @@
 
 [Դպրոցի կայքը](https://aura-balance.ru/) · [Պարապմունքներ Սոչիում](https://aura-balance.ru/pravilo-sochi) · [Պարապմունքներ Բելգորոդում](https://aura-balance.ru/pravilo-belgorod)
 
-[Ամբողջական տեքստը կայքում](https://aura-balance.ru/pravilo-first-session)
+[Ամբողջական տեքստը կայքում](https://aura-balance.ru/hy-pravilo-first-session)
