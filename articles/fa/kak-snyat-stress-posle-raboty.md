@@ -40,7 +40,7 @@
 
 پیوندهای متن:
 
-«نمی‌توانم آرام‌سازی کنم و مدام در تنشم» — https://aura-balance.ru/ne-mogu-rasslabitsya
+«نمی‌توانم آرام‌سازی کنم و مدام در تنشم» — https://aura-balance.ru/fa-ne-mogu-rasslabitsya
 
 «هنر گشودن انقباض» — https://aura-balance.ru/
 
