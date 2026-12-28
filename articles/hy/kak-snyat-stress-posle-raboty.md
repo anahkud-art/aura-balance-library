@@ -40,7 +40,7 @@
 
 Նյութում ներառված հղումները՝
 
-«Չեմ կարողանում թուլանալ, անընդհատ լարված եմ» — https://aura-balance.ru/ne-mogu-rasslabitsya
+«Չեմ կարողանում թուլանալ, անընդհատ լարված եմ» — https://aura-balance.ru/hy-ne-mogu-rasslabitsya
 
 «Արձակման արվեստը» — https://aura-balance.ru/
 
