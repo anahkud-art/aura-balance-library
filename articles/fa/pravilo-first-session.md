@@ -40,4 +40,4 @@
 
 [وبگاه مدرسه](https://aura-balance.ru/) · [جلسه‌ها در سوچی](https://aura-balance.ru/pravilo-sochi) · [جلسه‌ها در بلگورود](https://aura-balance.ru/pravilo-belgorod)
 
-[متن کامل در وبگاه](https://aura-balance.ru/pravilo-first-session)
+[متن کامل در وبگاه](https://aura-balance.ru/fa-pravilo-first-session)
