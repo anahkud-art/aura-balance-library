@@ -6,7 +6,7 @@
 
 [وب‌سایت مدرسه](https://aura-balance.ru/) · [کتابخانهٔ روسی](https://aura-balance.ru/stati) · [کتابخانهٔ فارسی](https://aura-balance.ru/fa-articles)
 
-متن کامل ۱۵ مقاله به زبان فارسی در اینجا در دسترس است. ترجمه‌های فارسی هر ۱۵ مقاله نیز در وب‌سایت مدرسه منتشر شده‌اند.
+متن کامل ۱۶ مقاله به زبان فارسی در اینجا در دسترس است. ترجمه‌های فارسی ۱۵ مقالهٔ پیشین در وب‌سایت مدرسه منتشر شده‌اند؛ مقالهٔ جدید را می‌توان اینجا خواند.
 
 ## متن کامل مقاله‌ها
 
@@ -25,6 +25,7 @@
 13. [نمی‌توانم آرام‌سازی کنم و مدام در تنشم. چه کار کنم؟](articles/fa/ne-mogu-rasslabitsya.md) · [در وب‌سایت](https://aura-balance.ru/fa-ne-mogu-rasslabitsya)
 14. [چگونه استرس را پس از کار کاهش دهیم؟](articles/fa/kak-snyat-stress-posle-raboty.md) · [در وب‌سایت](https://aura-balance.ru/fa-kak-snyat-stress-posle-raboty)
 15. [استرس مشکل تمام جهان است. چرا فراموش کرده‌ایم چگونه آرام‌سازی کنیم؟](articles/fa/stress-v-mire.md) · [در وب‌سایت](https://aura-balance.ru/fa-stress-v-mire)
+16. [نیروی ما کجا می‌رود؟](articles/fa/where-does-our-energy-go.md) — سرگئی موگوتا دربارهٔ خستگی، توجه در لحظهٔ حال، روش KDK و نخستین تمرین چهل‌روزهٔ اراده در Aura Balance می‌نویسد.
 
 ## کلاس‌های حضوری پراویلو (ПравИло)
 

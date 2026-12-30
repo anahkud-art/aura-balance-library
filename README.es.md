@@ -6,7 +6,7 @@ Autor: Sergey Moguta. Biblioteca abierta sobre el arte de la relajación, el mov
 
 [Sitio de la escuela](https://aura-balance.ru/) · [Biblioteca rusa](https://aura-balance.ru/stati)
 
-Aquí están disponibles los textos completos de los 15 artículos en español, incluidos tres textos de archivo del autor. Los quince artículos están publicados en el sitio web.
+Aquí están disponibles los textos completos de los 16 artículos en español, incluidos tres textos de archivo del autor. Los quince artículos anteriores están publicados en el sitio web; el nuevo se puede leer aquí.
 
 ## Cultura de la salud
 
@@ -31,6 +31,7 @@ Aquí están disponibles los textos completos de los 15 artículos en español, 
 13. [¿Cómo aliviar el estrés después del trabajo?](articles/es/kak-snyat-stress-posle-raboty.md)
 14. [El estrés es un problema mundial. ¿Por qué hemos olvidado cómo relajarnos?](articles/es/stress-v-mire.md)
 15. [¿Te da miedo probar Pravilo? ¿Cómo es la primera sesión?](articles/es/pravilo-first-session.md) — [Artículo completo en el sitio](https://aura-balance.ru/es-pravilo-first-session)
+16. [¿Adónde va nuestra energía?](articles/es/where-does-our-energy-go.md) — Sergey Moguta reflexiona sobre adónde va nuestra energía, presenta su método KDK (comodidad e incomodidad) y describe un primer ejercicio para entrenar la atención y la voluntad.
 
 Los materiales de la escuela presentan el enfoque del autor; no sustituyen el diagnóstico ni el tratamiento médico.
 

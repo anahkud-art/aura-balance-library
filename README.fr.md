@@ -8,7 +8,7 @@ Notre bibliothèque ouverte explore l'art de la relaxation, le mouvement conscie
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
-Le catalogue présente quinze textes français intégraux, dont trois archives de l'auteur. Les quinze sont publiés sur le site français.
+Le catalogue présente seize textes français intégraux, dont trois archives de l'auteur. Les quinze articles précédents sont publiés sur le site français ; le nouvel article est disponible ici.
 
 ## Culture du bien-être
 
@@ -33,6 +33,7 @@ Le catalogue présente quinze textes français intégraux, dont trois archives d
 13. **Comment évacuer le stress après le travail ?** — Étirements doux, respiration confortable et retour de l'attention au corps. La pratique régulière peut aider à développer la capacité de se détendre. [Lire en français](https://aura-balance.ru/fr-comment-evacuer-le-stress-apres-le-travail).
 14. **Le stress, un problème mondial : pourquoi avons-nous oublié comment nous détendre ?** — Les enquêtes internationales Gallup illustrent la fréquence du stress. Sergey Moguta propose d'apprendre à percevoir la tension et à pratiquer la relaxation par le corps et l'esprit. [Lire en français](https://aura-balance.ru/fr-le-stress-un-probleme-mondial).
 15. [Vous avez peur d’essayer le Pravilo ? Comment se déroule la première séance ?](articles/fr/pravilo-first-session.md) — [Texte intégral sur le site](https://aura-balance.ru/fr-pravilo-first-session)
+16. [Où va notre énergie ?](articles/fr/where-does-our-energy-go.md) — Sergey Moguta s'interroge sur la perte d'énergie, explique sa méthode KDK (confort et inconfort) et présente un premier exercice d'entraînement de l'attention et de la volonté.
 
 Les articles présentent l'approche éducative de l'école ; ils ne remplacent ni un diagnostic ni un traitement médical. Les textes intégraux sont accessibles gratuitement, sans inscription.
 
@@ -42,7 +43,7 @@ Les articles présentent l'approche éducative de l'école ; ils ne remplacent n
 
 ## Textes intégraux des articles
 
-Textes intégraux des quinze articles, dont trois textes d'archive de l’auteur. La publication sur le site est indiquée séparément.
+Textes intégraux des seize articles, dont trois textes d'archive de l’auteur. La publication sur le site est indiquée séparément.
 
 - [La culture de la santé commence par la mesure](articles/fr/fr-culture-de-la-mesure.md)
 - [La culture de l’attention](articles/fr/fr-culture-de-l-attention.md)
@@ -59,5 +60,6 @@ Textes intégraux des quinze articles, dont trois textes d'archive de l’auteur
 - [Je n’arrive pas à me détendre, je suis constamment tendu. Que faire ?](articles/fr/fr-je-n-arrive-pas-a-me-detendre.md)
 - [Comment évacuer le stress après le travail ?](articles/fr/fr-comment-evacuer-le-stress-apres-le-travail.md)
 - [Le stress, un problème mondial. Pourquoi avons-nous désappris à nous détendre ?](articles/fr/fr-le-stress-un-probleme-mondial.md)
+- [Où va notre énergie ?](articles/fr/where-does-our-energy-go.md)
 
 © Aura Balance · Sergey Moguta

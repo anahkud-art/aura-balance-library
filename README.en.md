@@ -8,7 +8,7 @@ The open library explores the art of relaxation, mindful movement, and everyday 
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
-The catalog lists fifteen complete English texts in this repository, including three archival authorial materials. All fifteen are published on the English website.
+The catalog lists sixteen complete English texts in this repository, including three archival authorial materials. Fifteen previous articles are published on the English website; the new article is available here.
 
 ## A culture of wellbeing
 
@@ -33,6 +33,7 @@ The catalog lists fifteen complete English texts in this repository, including t
 13. **How Can I Unwind After Work?** — Gentle stretching, comfortable breathing and other ways to shift attention from thoughts to bodily sensations; regular practice can help develop the skill of relaxation. [Read in English](https://aura-balance.ru/en-how-to-relieve-stress-after-work) · [Russian original](https://aura-balance.ru/kak-snyat-stress-posle-raboty).
 14. **Stress Is a Global Problem. Why Have We Forgotten How to Relax?** — International Gallup research shows how widespread everyday stress is. Sergey Moguta describes how people can notice tension and practice relaxation through both physical exercises and psychological awareness. [Read in English](https://aura-balance.ru/en-stress-global-problem) · [Russian original](https://aura-balance.ru/stress-v-mire).
 15. [Afraid to Try Pravilo? What Happens in the First Session?](articles/en/pravilo-first-session.md) — [Full article on the website](https://aura-balance.ru/en-pravilo-first-session)
+16. [Where does our energy go?](articles/en/where-does-our-energy-go.md) — Sergey Moguta reflects on where our energy goes, introduces the KDK method (comfort and discomfort) and describes the first exercise for training attention and will.
 
 ## About this library
 
@@ -44,7 +45,7 @@ Our materials introduce the school's educational approach to relaxation and move
 
 ## Full article texts
 
-Complete copies of all fifteen articles, including three archival authorial texts. Website publication status is shown separately.
+Complete copies of all sixteen articles, including three archival authorial texts. Website publication status is shown separately.
 
 - [A Culture of Health Begins with Moderation](articles/en/en-culture-of-moderation.md)
 - [The Culture of Attention](articles/en/en-culture-of-attention.md)
@@ -61,5 +62,6 @@ Complete copies of all fifteen articles, including three archival authorial text
 - [I Can’t Relax. I’m Always Tense. What Should I Do?](articles/en/en-i-cant-relax.md)
 - [How Can You Relieve Stress After Work?](articles/en/en-how-to-relieve-stress-after-work.md)
 - [Stress Is a Global Problem. Why Have We Forgotten How to Relax?](articles/en/en-stress-global-problem.md)
+- [Where does our energy go?](articles/en/where-does-our-energy-go.md)
 
 © Aura Balance · Sergey Moguta

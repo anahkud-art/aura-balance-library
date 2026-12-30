@@ -6,7 +6,7 @@ Autor: Sergey Moguta. Biblioteca aberta sobre a arte do relaxamento, o movimento
 
 [Site da escola](https://aura-balance.ru/) · [Biblioteca em russo](https://aura-balance.ru/stati)
 
-Aqui estão disponíveis os textos integrais dos 15 artigos em português, incluindo três textos de arquivo do autor. Os quinze artigos estão publicados no site.
+Aqui estão disponíveis os textos integrais dos 16 artigos em português, incluindo três textos de arquivo do autor. Os quinze artigos anteriores estão publicados no site; o novo artigo está disponível aqui.
 
 ## Cultura da saúde
 
@@ -31,6 +31,7 @@ Aqui estão disponíveis os textos integrais dos 15 artigos em português, inclu
 13. [Como aliviar o estresse depois do trabalho?](articles/pt/kak-snyat-stress-posle-raboty.md)
 14. [O estresse é um problema mundial. Por que esquecemos como relaxar?](articles/pt/stress-v-mire.md)
 15. [Tem medo de praticar no Pravilo? Como é a primeira sessão de treino](articles/pt/pravilo-first-session.md) — [Artigo completo no site](https://aura-balance.ru/pt-pravilo-first-session)
+16. [Para onde vão as nossas forças?](articles/pt/where-does-our-energy-go.md) — Sergey Moguta explica sua visão sobre a falta de energia, a atenção ao presente, o método KDK e o primeiro exercício de treinamento da vontade em quarenta dias.
 
 Os materiais da escola apresentam a abordagem do autor; não substituem o diagnóstico nem o tratamento médico.
 

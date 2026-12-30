@@ -8,7 +8,7 @@
 
 [Русский](README.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Deutsch](README.de.md) · [فارسی](README.fa.md) · [Հայերեն](README.hy.md)
 
-本仓库提供十五篇完整中文文章，其中三篇为作者历史文本存档。十五篇文章均已在学校中文网站发布。
+本仓库提供十六篇完整中文文章，其中三篇为作者历史文本存档。此前的十五篇文章已在学校中文网站发布；新文章可在此阅读。
 
 ## 健康文化
 
@@ -33,6 +33,7 @@
 13. **下班后如何缓解压力？** 通过轻柔的伸展、舒适的呼吸和规律练习，让注意力从思绪回到身体。[阅读中文全文](https://aura-balance.ru/zh-xia-ban-hou-huan-jie-ya-li)。
 14. **压力是全球性问题：为什么我们忘了如何放松？** 结合盖洛普国际调查，讨论日常压力以及如何通过身体练习和心理觉察培养放松能力。[阅读中文全文](https://aura-balance.ru/zh-quan-qiu-ya-li)。
 15. [害怕去练习 Pravilo（ПравИло）？第一次训练课是怎样进行的？](articles/zh/pravilo-first-session.md) — [官网全文](https://aura-balance.ru/zh-pravilo-first-session)
+16. [我们的精力去哪儿了？](articles/zh/where-does-our-energy-go.md) — 谢尔盖·莫古塔谈精力流失、KDK 法（舒适与不适）、当下的注意力，以及四十天的意志练习。
 
 本知识库介绍学校的教育理念和身心练习，不替代医疗诊断或治疗。完整文章可在学校官网免费阅读，无需注册。
 
@@ -42,7 +43,7 @@
 
 ## 文章全文
 
-此处提供全部十五篇文章全文，包括三篇作者历史存档。官网发布状态另行标注。
+此处提供全部十六篇文章全文，包括三篇作者历史存档。官网发布状态另行标注。
 
 - [健康文化始于分寸](articles/zh/zh-jian-kang-yu-fen-cun.md)
 - [注意力文化](articles/zh/zh-zhu-yi-li.md)
@@ -59,5 +60,6 @@
 - [总是紧张，无法放松，该怎么办？](articles/zh/zh-zong-shi-jin-zhang-zen-me-ban.md)
 - [下班后如何缓解压力？](articles/zh/zh-xia-ban-hou-huan-jie-ya-li.md)
 - [压力是全球性问题。我们为什么忘了如何放松？](articles/zh/zh-quan-qiu-ya-li.md)
+- [我们的精力去哪儿了？](articles/zh/where-does-our-energy-go.md)
 
 © Aura Balance · Sergey Moguta

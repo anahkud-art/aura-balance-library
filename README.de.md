@@ -6,7 +6,7 @@ Autor: Sergey Moguta. Offene Bibliothek über die Kunst der Entspannung, bewusst
 
 [Website der Schule](https://aura-balance.ru/) · [Russische Artikelsammlung](https://aura-balance.ru/stati)
 
-Hier stehen die vollständigen deutschen Texte aller 15 Artikel zur Verfügung, darunter drei archivierte Autorentexte. Alle fünfzehn Artikel sind auf der Website veröffentlicht.
+Hier stehen die vollständigen deutschen Texte aller 16 Artikel zur Verfügung, darunter drei archivierte Autorentexte. Die fünfzehn bisherigen Artikel sind auf der Website veröffentlicht; der neue Artikel ist hier verfügbar.
 
 ## Gesundheitskultur
 
@@ -31,6 +31,7 @@ Hier stehen die vollständigen deutschen Texte aller 15 Artikel zur Verfügung, 
 13. [Wie lässt sich Stress nach der Arbeit abbauen?](articles/de/kak-snyat-stress-posle-raboty.md)
 14. [Stress ist ein weltweites Problem. Warum haben wir verlernt, uns zu entspannen?](articles/de/stress-v-mire.md)
 15. [Haben Sie Angst vor Pravilo? Wie die erste Trainingseinheit abläuft](articles/de/pravilo-first-session.md) — [Vollständiger Artikel auf der Website](https://aura-balance.ru/de-pravilo-first-session)
+16. [Wohin geht unsere Energie?](articles/de/where-does-our-energy-go.md) — Sergey Moguta geht der Frage nach, wohin unsere Energie fließt, stellt seine KDK-Methode vor und beschreibt eine erste Übung für Aufmerksamkeit und Willen.
 
 Die Materialien der Schule stellen den Ansatz des Autors vor; sie ersetzen keine medizinische Diagnose oder Behandlung.
 

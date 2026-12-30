@@ -6,7 +6,7 @@ Penulis: Sergey Moguta. Perpustakaan terbuka tentang seni relaksasi, gerakan den
 
 [Situs sekolah](https://aura-balance.ru/) · [Perpustakaan berbahasa Rusia](https://aura-balance.ru/stati)
 
-Di sini tersedia teks lengkap 15 artikel dalam bahasa Indonesia, termasuk tiga arsip tulisan penulis. Kelima belas artikel telah diterbitkan di situs sekolah.
+Di sini tersedia teks lengkap 16 artikel dalam bahasa Indonesia, termasuk tiga arsip tulisan penulis. Lima belas artikel sebelumnya telah diterbitkan di situs sekolah; artikel baru dapat dibaca di sini.
 
 ## Budaya kesehatan
 
@@ -31,6 +31,7 @@ Di sini tersedia teks lengkap 15 artikel dalam bahasa Indonesia, termasuk tiga a
 13. [Bagaimana meredakan stres setelah bekerja?](articles/id/kak-snyat-stress-posle-raboty.md)
 14. [Stres adalah masalah dunia. Mengapa kita lupa cara untuk rileks?](articles/id/stress-v-mire.md)
 15. [Takut berlatih dengan Pravilo? Bagaimana sesi latihan pertama berlangsung](articles/id/pravilo-first-session.md) — [Artikel lengkap di situs](https://aura-balance.ru/id-pravilo-first-session)
+16. [Ke mana perginya tenaga kita?](articles/id/where-does-our-energy-go.md) — Sergey Moguta menjelaskan pandangannya tentang hilangnya energi, perhatian pada saat ini, metode KDK, dan latihan kehendak pertama selama empat puluh hari.
 
 Materi sekolah memperkenalkan pendekatan penulis; materi ini tidak menggantikan diagnosis atau pengobatan medis.
 
